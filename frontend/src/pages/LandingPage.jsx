@@ -200,7 +200,7 @@ const LandingPage = () => {
                         <FadeInUp delay={0.8}>
                             <p className="text-xl text-gray-600 max-w-lg leading-relaxed font-light backdrop-blur-sm">
                                 Empowering citizens with a transparent, efficient, and accountable platform.
-                                Your grievances, heard and resolved.
+
                             </p>
                         </FadeInUp>
 
